@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/EmployeeTax_ReactJS/static/css/main.2c1287f5.css",
+    "main.js": "/EmployeeTax_ReactJS/static/js/main.7f1b7bf4.js",
+    "index.html": "/EmployeeTax_ReactJS/index.html",
+    "main.2c1287f5.css.map": "/EmployeeTax_ReactJS/static/css/main.2c1287f5.css.map",
+    "main.7f1b7bf4.js.map": "/EmployeeTax_ReactJS/static/js/main.7f1b7bf4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2c1287f5.css",
+    "static/js/main.7f1b7bf4.js"
+  ]
+}
